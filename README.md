@@ -28,7 +28,7 @@
   </a>
 
   <!-- RIGHT (STRAW) -->
-  <a href="https://spokeidk.straw.page">
+  <a href="https://bryanhodukov.straw.page">
     <img src="https://github.com/user-attachments/assets/2438d0c5-6887-4f51-9c6d-392bbb83d6a7"width="200">straw
   </a>
 
